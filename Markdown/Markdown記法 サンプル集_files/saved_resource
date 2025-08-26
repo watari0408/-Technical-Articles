@@ -1,0 +1,43 @@
+
+var ftGUID_7970057="61537CC2C98897";
+var ftConfID_7970057="0";
+var ftParams_7970057="ftOBA=1&ft_domain=qiita.com&ft_ifb=1&ft_agentEnv=0&ft_referrer=https%3A%2F%2Fqiita.com%2F;https%3A%2F%2Fqiita.com%2Ftbpgr%2Fitems%2F989c6badefff69377da7&us_privacy=${US_PRIVACY}&cachebuster=330973.71804883913&ft_keyword=DV360CampID:__19996375179__&ft_section=DV360CampID:19996375179&ft_partnerimpid=ABAjH0hP_pSwbsTjZvPjFbz7tMtF";
+var ftKeyword_7970057="";
+var ftCustom_7970057="";
+var ftSection_7970057="DV360CampID:19996375179";
+var ftSegment_7970057="";
+var ftSegmentList_7970057=[];
+var ftRuleMatch_7970057="0";
+var ftTimestamp_7970057="1755519715";
+var ftGeoC2_7970057="jp";
+var ftGeoState_7970057="27";
+var ftGeoCity_7970057="kanan";
+var ftISP_7970057="japan nation-wide network of softbank corp.";
+var ftSpeed_7970057="broadband";
+var ftConnType_7970057="wifi";
+var ftDMA_7970057="392002";
+var ftLong_7970057="135.65";
+var ftLat_7970057="34.47";
+var ftPostal_7970057="585-0023";
+var ftTimeZone_7970057="+900";
+var ftMobileCarrier_7970057="";
+var ftImp7970057 = {};
+ftImp7970057.privacy = "x";
+ftImp7970057.guidAge = "286";
+ftImp7970057.impID = "123E756F-52DD-BC55-85AA-BBF7EE26AE84";
+ftImp7970057.duid = "FT:61537CC2C98897";
+
+ftImp7970057.ft_tpplid = "";
+ftImp7970057.ft_c = {};
+ftImp7970057.gdpr = "";
+ftImp7970057.gdpr_consent = "";
+ftImp7970057.gdpr_pd = "";
+ftImp7970057.oob_consent = "";
+ftImp7970057.gdprStoredConsent = "";
+ftImp7970057.us_privacy = "!!US_PRIVACY!";
+ftImp7970057.gpc = "";
+
+ftImp7970057.jsAppend = "1";
+var ftCreativeId_7970057 = "5496536";
+(function(){var tag=document.getElementById("ft_servedby_7970057")||function(s){return s[s.length-1]}(document.getElementsByTagName("script")),js=document.createElement("script");js.src="https://ajs-assets.ftstatic.com/ftUtils.js";js.id="ftscript_m7970057";js.setAttribute("name","ftscript_m7970057");tag.parentNode.insertBefore(js,tag)})();window.fTChecker=window.fTChecker||function(id){if(!id)return false;id=""+id;if(window.hasOwnProperty("ftUtils")){window["ft"+id]=Object.assign({},window.ftUtils.common);window["ft"+id].getBannerConfig(id)}else(function(id){window.setTimeout(function(){window.fTChecker(id)},50)})(id)};window.fTChecker("7970057");
+
